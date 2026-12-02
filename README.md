@@ -84,14 +84,14 @@ GITLAB_BRANCH_BATCH_CLEANER_UPDATE_CHECK_TIMEOUT=800 gitlab-branch-batch-cleaner
 如果没有配置 `PRIVATE-TOKEN`，进入页面后会自动打开配置弹窗，并提示填写 token。弹窗中会按当前 `Base URL` 拼接 Personal Access Tokens 页面，例如：
 
 ```text
-https://git.17zjh.com/-/user_settings/personal_access_tokens
+https://git.xxx.com/-/user_settings/personal_access_tokens
 ```
 
 字段：
 
-- `Base URL`：必填，例如 `https://git.17zjh.com`
+- `Base URL`：必填，例如 `https://git.xxxx.com`
 - `PRIVATE-TOKEN`：必填，GitLab Personal Access Token
-- `Group Path`：例如 `ivy_love/front-end`
+- `Group Path`：例如 `xxx/xxx`
 - `默认选中规则`：可开启“已合并到默认分支”，也可维护自定义正则规则；自定义规则包含启用状态、规则名和分支名正则。
 
 项目列表使用 GitLab API，并处理分页：
@@ -123,8 +123,8 @@ https://git.17zjh.com/-/user_settings/personal_access_tokens
 例如：
 
 ```text
-http://127.0.0.1:4178/ivy_love/front-end
-http://127.0.0.1:4178/ivy_love/front-end/ivy-admin/-/branches
+http://127.0.0.1:4178/xxxx/front-end
+http://127.0.0.1:4178/xxxxx/front-end/ivy-admin/-/branches
 ```
 
 ## 删除规则

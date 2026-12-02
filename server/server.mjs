@@ -16,9 +16,9 @@ const configRoot =
 const configFile = path.join(configRoot, 'config.json');
 
 const defaultConfig = {
-  baseUrl: 'https://git.17zjh.com',
+  baseUrl: '',
   privateToken: '',
-  groupPath: 'ivy_love/front-end',
+  groupPath: '',
   selectionRules: {
     headInDefaultBranch: true,
     custom: []

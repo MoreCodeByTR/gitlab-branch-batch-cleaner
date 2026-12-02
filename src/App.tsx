@@ -50,9 +50,9 @@ const defaultSelectionRules: BranchSelectionRulesConfig = {
 };
 
 const defaultConfig: AppConfig = {
-  baseUrl: 'https://git.17zjh.com',
+  baseUrl: '',
   privateToken: '',
-  groupPath: 'ivy_love/front-end',
+  groupPath: '',
   selectionRules: defaultSelectionRules
 };
 const APP_VERSION = packageInfo.version;
@@ -1508,7 +1508,7 @@ function SettingsModal({
               required
               value={config.baseUrl}
               onChange={(event) => onChange({ ...config, baseUrl: event.target.value })}
-              placeholder="https://git.17zjh.com"
+              placeholder="https://git.xxx.com"
             />
           </label>
           <label>
@@ -1531,7 +1531,7 @@ function SettingsModal({
             <input
               value={config.groupPath}
               onChange={(event) => onChange({ ...config, groupPath: event.target.value })}
-              placeholder="ivy_love/front-end"
+              placeholder="xxx/xxxx"
             />
           </label>
           <section className="settings-section">
