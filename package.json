@@ -10,7 +10,6 @@
     "bin",
     "server",
     "dist",
-    "docs/images",
     "README.md"
   ],
   "scripts": {
